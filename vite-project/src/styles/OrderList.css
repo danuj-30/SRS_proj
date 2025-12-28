@@ -1,0 +1,28 @@
+.order-list h2 {
+  margin-bottom: 15px;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.order-status {
+  font-weight: bold;
+}
+
+.status-pending {
+  color: orange;
+}
+
+.status-delivered {
+  color: green;
+}
+
+.add-order-btn {
+  background: #2563eb;
+  color: white;
+  margin-bottom: 15px;
+}

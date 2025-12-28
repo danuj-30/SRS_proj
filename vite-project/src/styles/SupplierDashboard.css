@@ -1,0 +1,15 @@
+.supplier-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.supplier-name {
+  font-weight: bold;
+}
+
+.order-btn {
+  background: #16a34a;
+  color: white;
+}

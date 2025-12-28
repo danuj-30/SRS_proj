@@ -1,0 +1,14 @@
+.return-form input,
+.return-form select,
+.return-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.return-form button {
+  background: #dc2626;
+  color: white;
+}

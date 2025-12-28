@@ -1,0 +1,13 @@
+.order-details h2 {
+  margin-bottom: 10px;
+}
+
+.order-details p {
+  margin: 8px 0;
+}
+
+.back-btn {
+  background: #64748b;
+  color: white;
+  margin-top: 10px;
+}
